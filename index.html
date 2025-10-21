@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="header">
+                <ul class="list">
+                    <img src="snack_logo.png" class="image">
+                    <li>
+                        <a href="#home">
+                            <ion-icon name="home-outline"></ion-icon>Home</a>
+                    </li>
+                    <li>
+                        <a href="#About">
+                            <ion-icon name="person-outline"></ion-icon>About</a>
+                    </li>
+                    <li>
+                        <a href="#items">
+                            <ion-icon name="fast-food-outline"></ion-icon>Items</a>
+                    </li>
+                    <li>
+                        <a href="#cart">
+                            <ion-icon name="cart-outline"></ion-icon>Cart</a>
+                    </li>
+                    <li>
+                        <a href="#contact">
+                            <ion-icon name="call-outline"></ion-icon>Contact</a>
+                    </li>
+                    <button type="submit" value="SUBMIT" class="btn" id="openLogin"><ion-icon name="log-in-outline"></ion-icon>&nbsp;Login</button>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <div class="mydiv">
+        <img src="chips_bg.png">
+        <h1 class="h1">Turn your hunger into happiness <br>
+            <h1 class="h2"><span style="color:red" class="span">snacks from CrispyCart!</span></h1>
+        </h1>
+        <button class="btn-2" onclick="ordernow_btn()"><ion-icon name="cart-outline"></ion-icon>OrderNow</button>
+
+    </div>
+    <div class="logo">
+        <a href="https://www.facebook.com/" class="logo_icon">
+            <ion-icon name="logo-facebook"></ion-icon>
+        </a>
+        <a href="https://www.instagram.com/" class="logo_icon">
+            <ion-icon name="logo-instagram"></ion-icon>
+        </a>
+        <a href="https://www.linkedin.com/in/madivili-naresh-4309a8255/" class="logo_icon">
+            <ion-icon name="logo-linkedin"></ion-icon>
+        </a>
+        <a href="https://github.com/" class="logo_icon">
+            <ion-icon name="logo-github"></ion-icon>
+        </a>
+    </div>
+    <dialog id="loginDialog">
+        <h2>Login Form</h2>
+        <form onsubmit=" return loginValidation()">
+            <label>Username</label>
+            <input type="text" id="login_user" placeholder="Enter registered Username"><br><br><br>
+            <ion-icon name="person-outline" id="person1"></ion-icon>
+            <div id="login_userError" class="error"></div>
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter registered Password" id="showcreatepassword">
+            <ion-icon name="eye-outline" onclick="f2()" id="Loginshow"></ion-icon>
+            <div id="login_passError" class="error"></div>
+
+
+            <button type="submit" class="login_btn" id="Login_button">Login</button>
+            <p style="font-size: larger;">Don't Have An Account?
+                <button type="button" id="openRegister">Register</button>
+            </p>
+            <p id="closeLogin">
+                <ion-icon name="close-outline"></ion-icon>
+            </p>
+
+        </form>
+    </dialog>
+    <dialog id="registerDialog">
+        <h2>Register Form</h2>
+        <div class="form_align">
+            <form onsubmit="return registervalidation()">
+                <label>Username</label>
+                <input type="text" id="username" placeholder="Create Username"><br><br>
+                <ion-icon name="person-outline" id="person"></ion-icon>
+                <div id="userError" class="error"></div>
+
+                <label>Password</label>
+                <input type="password" placeholder="Create Password" id="showcreateregisterpassword"><br><br>
+                <ion-icon name="eye-outline" onclick="f3()" id="show1"></ion-icon>
+                <div id="passError" class="error"></div>
+
+
+                <label>Confirm Password</label>
+                <input type="password" placeholder="Confirm Password" id="showpassword">
+                <ion-icon name="eye-outline" onclick="f1()" id="show"></ion-icon>
+                <div id="c_passError" class="error"></div>
+
+                <button class="register_btn">Register</button>
+                <p>Already Have An Account?<button id="backToLogin">backToLogin</button></p>
+            </form>
+        </div>
+    </dialog>
+    <footer>
+        &copy;Allrights for CrispyCart 2025
+    </footer>
+    <div class="items_cart">
+        <h2>Items at CrispyCart</h2>
+        <div>
+            <img src="pack_snack_background.png " class="item1">
+            <img src="hot_chips_bg.png" class="item2">
+            <img src="m_chips_bg.png" class="item3">
+            <img src="t_chips_bg.png" class="item4">
+            <img src="mix-removebg.png" class="item5">
+            <img src="banana_chips_bg.png" class="item6">
+            <img src="round_chips_bg.png" class="item7">
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+</body>
+
+</html>
